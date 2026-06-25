@@ -1,0 +1,51 @@
+Text,Emotion,Sentiment
+"I feel very happy today after getting good marks.",Joy,Positive
+"I am excited about my new project.",Joy,Positive
+"I finally completed my assignment on time.",Joy,Positive
+"My friends surprised me today.",Joy,Positive
+"I enjoyed spending time with my family.",Joy,Positive
+"I feel motivated to study harder.",Joy,Positive
+"I got selected for the college event.",Joy,Positive
+"I love learning new programming languages.",Joy,Positive
+"I feel confident about tomorrow's exam.",Joy,Positive
+"Everything is going well today.",Joy,Positive
+"I am feeling lonely in my hostel.",Loneliness,Negative
+"No one understands me.",Loneliness,Negative
+"I miss my family a lot.",Loneliness,Negative
+"I have no one to talk to.",Loneliness,Negative
+"I feel isolated from everyone.",Loneliness,Negative
+"I am stressed because of exams.",Stress,Negative
+"I have too many assignments.",Stress,Negative
+"I can't manage my studies anymore.",Stress,Negative
+"I am overwhelmed with deadlines.",Stress,Negative
+"I don't know how to finish all my work.",Stress,Negative
+"I feel anxious before presentations.",Anxiety,Negative
+"My heart races before exams.",Anxiety,Negative
+"I worry about my future every day.",Anxiety,Negative
+"I keep overthinking everything.",Anxiety,Negative
+"I cannot sleep because I am worried.",Anxiety,Negative
+"I am feeling very sad today.",Sadness,Negative
+"I failed my exam.",Sadness,Negative
+"I cried after receiving my results.",Sadness,Negative
+"I lost confidence in myself.",Sadness,Negative
+"I feel hopeless.",Sadness,Negative
+"I am angry with myself.",Anger,Negative
+"My friends ignored me.",Anger,Negative
+"I hate making mistakes.",Anger,Negative
+"I get frustrated easily.",Anger,Negative
+"I am upset because no one listens.",Anger,Negative
+"I am calm and relaxed today.",Calm,Positive
+"I feel peaceful after meditation.",Calm,Positive
+"I had a refreshing walk this morning.",Calm,Positive
+"I am grateful for my friends.",Gratitude,Positive
+"I appreciate everything I have.",Gratitude,Positive
+"I am thankful for my teachers.",Gratitude,Positive
+"I believe tomorrow will be better.",Hope,Positive
+"I am optimistic about my future.",Hope,Positive
+"I will overcome this difficult time.",Hope,Positive
+"I need some rest after studying.",Neutral,Neutral
+"I am attending my classes regularly.",Neutral,Neutral
+"I finished today's tasks.",Neutral,Neutral
+"I am reading a new book.",Neutral,Neutral
+"I have my lab tomorrow.",Neutral,Neutral
+"I am preparing for my interview.",Neutral,Neutral
